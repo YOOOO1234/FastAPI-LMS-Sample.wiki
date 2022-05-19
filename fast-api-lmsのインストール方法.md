@@ -69,6 +69,10 @@ https://docs.docker.com/desktop/windows/release-notes/
 で必要なライブラリをインストールします.   
 この状態, または次のコマンドでエラーが出る場合は, `npm audit fix`を実行してください. 
 
+追加で、以下のコマンドを実行してください.
+
+    npm install --save marked
+
 次に, 作成したプロジェクトを起動します. 以下のコマンドを実行します. 
 
     npm run serve
