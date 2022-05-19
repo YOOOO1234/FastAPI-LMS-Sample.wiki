@@ -42,7 +42,7 @@ https://docs.docker.com/desktop/windows/release-notes/
     docker-compose run --entrypoint "poetry install" backend
     
 #### コンテナを立ち上げる. 
-`Docker Desktop` 上の `Container → fast-api-lms → fast-api-lms_frontend_1 → Start` をクリックします.  
+`Docker Desktop` 上の `Container → fastapi-lms-sample → fastapi-lms-sample_frontend_1 → Start` をクリックします.  
 
 ![image](https://user-images.githubusercontent.com/29095003/155274753-02d0ef78-a1ff-43aa-9184-42c75b8ff9c7.png)
     
@@ -54,7 +54,7 @@ https://docs.docker.com/desktop/windows/release-notes/
   
 #### フロントエンドのプロジェクト作成
 フロントエンドとして使用する`Vue.js`のプロジェクトを作成します. 
-`Docker Desktop` 上の `Container → fast-api-lms → fast-api-lms_frontend_1 → CLI` をクリックします.   
+`Docker Desktop` 上の `Container → fastapi-lms-sample → fastapi-lms-sample_frontend_1 → CLI` をクリックします.   
 
 ![image](https://user-images.githubusercontent.com/29095003/155274124-b12c7ec3-31b9-4e8c-9e8d-41f0f165ac7c.png)
 
@@ -85,7 +85,7 @@ https://docs.docker.com/desktop/windows/release-notes/
 ログインフォームが表示されます. 
 
 #### データベースの確認
-`Docker Desktop` 上の `Container → fast-api-lms → fast-api-lms_db_1 → CLI` をクリックします.   
+`Docker Desktop` 上の `Container → fastapi-lms-sample → fastapi-lms-sample_db_1 → CLI` をクリックします.   
 新しく端末が立ち上がるので, 端末上で
 
     mysql
