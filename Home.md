@@ -15,6 +15,11 @@ http://localhost:8080/Login
 一方で、下の画像に表示されている教師アカウント(yanagi@yanagi)でログインすると、教師用のページに遷移し、学習コースの追加・期限編集などの管理が行えます。
 <img width="843" alt="スクリーンショット 2022-05-19 16 21 31" src="https://user-images.githubusercontent.com/47232971/169235398-a0ac0df0-00c2-455c-94d0-58ee030dd186.png">
 
+## ログアウト
+
+ログアウトは、画面右上にあるところLOGOUTの文字をクリックするとできます。
+<img width="1015" alt="スクリーンショット 2022-05-24 9 23 49" src="https://user-images.githubusercontent.com/47232971/169924603-0be427e1-f544-48ee-8713-404a218031c0.png">
+
 
 ## 学習コース選択・追加（教師専用）
 
