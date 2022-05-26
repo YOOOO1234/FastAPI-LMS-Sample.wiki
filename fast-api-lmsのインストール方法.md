@@ -29,7 +29,7 @@ https://docs.docker.com/desktop/windows/release-notes/
 #### docker 環境のビルド
 以下のコマンドを実行し, `clone`したディレクトリに移動します.
 
-    cd クローンした場所/Fast-API-LMS-Sample
+    cd クローンした場所/FastAPI-LMS-Sample
 
 続いて, docker環境をビルドします.  
 
